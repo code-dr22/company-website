@@ -1,0 +1,351 @@
+body{
+  margin: 0;
+  font-family: Archia, sans-serif;
+  color: #1e1e2f;
+  padding-top: 20px;
+  padding-left: 100px;
+  padding-bottom: 100px;
+  background-color: rgb(216, 207, 207);
+}
+
+.brand-name{
+  font-size: 30px;
+  font-weight: 600;
+  line-height: 30px;
+  margin-right: 90px;    
+}
+.head-options{
+  font-size: 20px;
+  font-weight: 500;
+  line-height: 30px;    
+  margin-right: 25px;
+  color: rgb(44, 40, 34);
+}
+.login-option{
+  font-size: 20px;
+  font-weight: 500;
+  line-height: 30px;    
+  margin-left: 295px;
+  color:   rgb(44, 40, 34);
+}
+.trial{
+    padding: 10px 34px 10px 34px;
+    background-color: black;
+    border-radius: 24px;
+    color: rgb(236, 236, 236);
+    font-size: 18;
+    border: none;
+    margin-left: 30px;
+}
+.flex-box{
+  display: flex;
+  margin-top: 30px;
+  position: relative;
+}
+.content-bold{
+  margin-top: 40px;
+  margin-right: 95px;
+}
+.content-tittle{
+  font-size: 70px;
+  font-weight: 700;
+  line-height: 2px;
+}
+.first-image{
+    height: 500px;
+    width: 450px;
+   object-fit: cover;
+    border-radius: 20px;
+    margin-right: 25px;
+}
+.second-image{
+    height: 500px;
+    width: 170px;
+    border-radius: 20px;
+    margin-right: 25px;
+}
+.absolute-div{
+  position: absolute;
+  top: 370px;
+  left: 0px;
+}
+.search-bar{
+  height: 80px;
+  width: 280px;
+  color: black;
+  font-size: 25px;
+  font-weight: 600;
+  padding-left: 15px;
+  border: 1px solid rgb(222, 222, 222);
+  
+}
+.Go-button{
+  height: 80px;
+  padding-left: 35px;
+  padding-right: 35px;
+  background-color: rgb(3, 158, 26);
+  border-radius: 1px;
+  color: rgb(6, 6, 6);
+  font-size: 25px;
+  font-weight: 600;
+  border: none;
+  margin-left: -5px;
+}
+.mid-paragraph{
+  font-size: 25px;
+  font-weight: 500;
+  text-align: center;
+  margin-right: 100px;
+  margin-top: 60px;
+}
+.sub-content-head{
+  display: flex;
+  justify-content: space-between;
+  padding-left: 260px;
+  padding-right: 360px;
+}
+.categories{
+  font-size: 12px;
+  font-weight: 500;
+
+}
+.image-flexbox{
+  display: flex;
+  justify-content: space-between;
+  padding-right: 100px;
+  padding-top: 30px;
+}
+.img-1, .img-2, .img-3, .img-4{
+  width:275px ;
+  object-fit: cover;
+  margin-right: 20px;
+  border-radius: 10px;
+}
+.img-1{
+  height: 200px;
+}
+.img-2{
+  height: 250px;
+}
+.img-3{
+  height: 340px;
+}
+.img-4{
+  height: 200px;
+}
+.class-option{
+  font-size: 18px;
+  font-weight: 600;
+  line-height: 8px;
+}
+.class-duration{
+  
+  font-size: 12px;
+  font-weight: 500;
+
+}
+
+.text-relative-div{
+  position: relative;
+  padding-top: 45px;
+}
+.paragrap-mid-2{
+  font-size: 30px;
+  font-weight: 600;
+  line-height: 38px;
+  width: 270px;
+}
+.text-absolute{
+  position: absolute;
+  left: 700px;
+  top: 70px;
+  width: 390px;
+  background-color: white;
+}
+.labor-market{
+  margin-bottom: 20px;
+  margin-left: 10px;
+  font-size: 19px;
+  font-weight: 500;
+}
+.calender{
+  display: flex ;
+  background-color: rgb(87, 159, 87);
+  height: 80px;
+  padding: 10px 10px 10px 15px;
+  align-items: center;
+}
+.bold-no{
+  font-size: 30px;
+  font-weight: 600;
+  margin-right: 15px;
+}
+.bold-text-1, .bold-text-2{
+  width: 50px;
+  font-size: 16px;
+  font-weight: 500;
+}
+.bold-text-1{
+  margin-right: 120px;
+}
+.bold-text-2{
+  margin-right:20px ;
+  width: 70px;
+}
+.flex-box-3{
+  display: flex;
+  justify-content: space-between;
+  padding-right: 90px;
+}
+
+.paragrap-mid-div{
+  margin-right: 50px;
+}
+
+.paragrap-sub-div{
+  width: 170px;
+  margin-top: 40px;
+}
+.paragraph-tittle{
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 5px;
+}
+.paragraph-content{
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.image-relative{
+  height: 300px;
+  width: 670px;
+  object-fit: cover;
+  border-radius: 20px;
+}
+.bottom-content{
+  margin-bottom: 40px;
+}
+.customer-say{
+  text-align: center;
+  font-size: 27px;
+  font-weight: 600;
+  margin-bottom: 30px;
+}
+.reviews{
+  display: flex;
+  justify-content: space-between;
+  padding-right: 10px;
+}
+
+.review-1{
+   width: 260px;
+   height: 180px;
+   border-radius: 10px;
+   background-color: white;
+   padding-left: 15px;
+   padding-right: 15px;
+}
+.review-paragraph{
+  font-size: 15px;
+  margin-bottom: 20px;
+}
+.reviews-container{
+  display: flex;
+  align-items: center;
+}
+.profile-pic{
+  height: 50px;
+  width:50px ;
+  border-radius: 25px;
+  object-fit: fill;
+  margin-right: 8px;
+}
+.p-author{
+  font-size: 12px;
+  line-height: 8px;
+  font-weight: 600;
+}
+.p-tittle{
+  font-size: 12px;
+  line-height: 8px;
+}
+.bottom-content-2{
+  width: 1000px;
+  margin-top: 130px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-bottom: 35px;
+  border-bottom: 1px solid rgb(145, 145, 145);
+}
+.Skillex{
+  font-size: 30px;
+  font-weight: 600;
+  
+}
+.dot{
+  color: rgb(147, 147, 147);
+  font-size: 28px;
+  margin-left: 0;
+}
+.flex-column{
+  display: flex;
+  justify-content: space-between;
+}
+.flex-column-content{
+  margin-right: 70px;
+}
+.flex-column-paragraph{
+  font-size: 16px;
+  color: #414141;
+}
+.join-paragraph{
+    font-size: 18px;
+    font-weight: 600;
+    line-height: 8px;
+}
+.search-bar-2{
+  height: 55px;
+  width: 200px;
+  color: black;
+  font-size: 16px;
+  padding-left: 15px;
+  border: 1px solid rgb(222, 222, 222);
+  
+}
+.Go-button-2{
+  height: 55px;
+  padding-left: 25px;
+  padding-right: 25px;
+  background-color: rgb(3, 158, 26);
+  border-radius: 1px;
+  color: rgb(6, 6, 6);
+  font-size: 22px;
+  font-weight: 600;
+  border: none;
+  margin-left: -5px;
+}
+.footer{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 20px;
+  width: 1000px;
+}
+.footer-sub{
+  display: flex;
+  align-items: center;
+}
+.logo-img{
+  height: 50px;
+  width:50px ;
+   border-radius: 25px;
+  object-fit: contain;
+  margin-right: 10px;
+}
+.footer-img{
+  height: 50px;
+  width:50px ;
+  border-radius: 25px;
+  object-fit: contain;
+}
